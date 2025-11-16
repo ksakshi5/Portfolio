@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Sakshi Kulkarni — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Sakshi Kulkarni</div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <div class="hero-left">
+        <h1>Hi, I'm <span class="accent">Sakshi</span></h1>
+        <p class="lead">Aspiring SQL & Full‑Stack Developer — strong foundations in databases, PL/SQL, REST APIs and frontend development. Seeking SQL Developer Internship to build reliable, scalable data systems.</p>
+        <div class="cta-row">
+          <a class="btn" href="Sakshi_SQL_Developer_Resume.pdf" download>Download Resume</a>
+          <a class="btn outline" href="#projects">View Projects</a>
+        </div>
+        <div class="quick-info">
+          <span>📍 Ahmednagar, India</span>
+          <span>📧 kulkarnisakshi592003@gmail.com</span>
+          <span>📱 80802 33523</span>
+        </div>
+      </div>
+      <div class="hero-right">
+        <div class="photo-frame">
+          <img src="photo.jpeg" alt="Sakshi Kulkarni photo">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container card">
+      <h2>About Me</h2>
+      <p>I am a BE (E&amp;TC) student with Honors in Data Science (CGPA: 8.45). I enjoy turning raw data into useful information and creating responsive, accessible web interfaces. My strengths are SQL, PL/SQL, data modeling, API testing, and building frontend experiences using React and modern JS.</p>
+      <ul class="bullets">
+        <li>Detail-oriented and strong problem-solving skills</li>
+        <li>Experience with MySQL, Oracle SQL, PL/SQL, Postman</li>
+        <li>Hands-on experience with REST APIs, ETL tasks, and database optimization</li>
+      </ul>
+    </section>
+
+    <section id="skills" class="container card">
+      <h2>Skills</h2>
+      <div class="skill-grid">
+        <div><strong>Databases</strong><span>MySQL, Oracle SQL, PostgreSQL, PL/SQL</span></div>
+        <div><strong>Backend</strong><span>Node.js, REST APIs, ETL</span></div>
+        <div><strong>Frontend</strong><span>HTML5, CSS3, JavaScript, React</span></div>
+        <div><strong>Tools</strong><span>Postman, Git, VS Code, JIRA</span></div>
+        <div><strong>Testing</strong><span>Manual Testing, API Testing, Test Case Design</span></div>
+        <div><strong>Other</strong><span>Data Modeling, Query Optimization, Debugging</span></div>
+      </div>
+    </section>
+
+    <section id="projects" class="container card">
+      <h2>Selected Projects</h2>
+
+      <article class="project">
+        <h3>Cloud-Based Student Record System — Oracle PL/SQL</h3>
+        <p>Designed relational schema and implemented triggers, stored procedures and functions to automate record handling, validations and access control. Implemented indexing and query optimization to speed up retrieval for large datasets.</p>
+        <p class="project-tags">Technologies: Oracle PL/SQL, Triggers, Functions, Indexing</p>
+      </article>
+
+      <article class="project">
+        <h3>Sales Insights Data Warehouse (ETL + MySQL)</h3>
+        <p>Built a star-schema data warehouse for sales analytics, wrote ETL scripts to transform raw CSV data, and developed SQL queries for KPIs including revenue trends and top products. Created materialized views for faster dashboard loads.</p>
+        <p class="project-tags">Technologies: MySQL, ETL, Data Modeling, SQL</p>
+      </article>
+
+      <article class="project">
+        <h3>AI-Powered Document Viewer (React + OpenAI)</h3>
+        <p>Front-end viewer supporting PDF/MD/Excel with summarization using OpenAI streaming APIs. Built a robust UI with attention to accessibility and performance.</p>
+        <p class="project-tags">Technologies: React, TypeScript, OpenAI SDK</p>
+      </article>
+
+      <p class="hint">Tip: Want any project expanded into a live demo? I can add interactive examples or hosted links.</p>
+    </section>
+
+    <section id="experience" class="container card">
+      <h2>Experience & Certificates</h2>
+      <div class="exp-grid">
+        <div>
+          <h4>Software/Web Dev Intern — CodSoft</h4>
+          <p>Jan 2024 – Apr 2024</p>
+          <ul>
+            <li>Executed SQL-backed UI workflows and validated REST APIs using Postman.</li>
+            <li>Debugged UI flows and wrote structured test cases to improve reliability.</li>
+            <li>Collaborated to streamline releases and improve deployment efficiency.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Certifications</h4>
+          <ul>
+            <li>Oracle SQL &amp; PL/SQL</li>
+            <li>Manual Testing</li>
+            <li>HackerRank 6★ SQL Badge</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container card">
+      <h2>Contact</h2>
+      <p>If you'd like to discuss an internship or a project collaboration, reach out:</p>
+      <form id="contactForm" class="contact-form" onsubmit="return false;">
+        <label>
+          <span>Name</span>
+          <input id="name" type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          <span>Email</span>
+          <input id="email" type="email" placeholder="you@example.com" required>
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea id="message" rows="4" placeholder="Tell me about the opportunity..." required></textarea>
+        </label>
+        <div class="form-row">
+          <button id="sendBtn" class="btn">Send Message</button>
+          <button type="button" class="btn outline" onclick="window.location.href='Sakshi_SQL_Developer_Resume.pdf'">Download Resume</button>
+        </div>
+        <p id="formResponse" class="form-response" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Sakshi • Built with HTML, CSS & JS</p>
+    </div>
+  </footer>
+</body>
+</html>
